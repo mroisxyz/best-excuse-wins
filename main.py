@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = "My keyboard died, so I dictated the whole thing to my phone, which heard 'deadline' as 'dead lion' and refused on principle."
+ENTRY = "My keyboard died, so I dictated the entire update to my phone, which heard 'deadline' as 'dead lion' and refused on principle."
 
 
 def main() -> None:
